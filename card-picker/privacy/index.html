@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RayTech Card Picker Privacy Policy</title>
+<style>
+ body{font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:#1a1a1a;max-width:760px;margin:2rem auto;padding:0 1rem}
+ h1{font-size:1.9rem} h2{font-size:1.25rem;margin-top:2rem;border-top:1px solid #e5e5e5;padding-top:1rem}
+ table{border-collapse:collapse;width:100%;margin:1rem 0} th,td{border:1px solid #ddd;padding:.5rem .7rem;text-align:left;vertical-align:top} th{background:#f6f6f6}
+ code{background:#f2f2f2;padding:.1rem .3rem;border-radius:3px} blockquote{margin:1rem 0;padding:.6rem 1rem;background:#fff8e1;border-left:4px solid #f5b800}
+ mark{background:#ffe9a8} a{color:#0b57d0}
+</style>
+</head>
+<body>
+<h1>RayTech Card Picker Privacy Policy</h1>
+<p><strong>Effective date:</strong> December 21, 2026<br>
+<strong>Published at:</strong> https://roalts.com/card-picker/privacy<br>
+<strong>Operator:</strong> RayTech ("we", "us")<br>
+<strong>Contact:</strong> raghav.apoorv2@gmail.com</p>
+<h2>The short version</h2>
+<p>RayTech Card Picker is a free Chrome extension that tells you which of your own credit cards earns the most rewards at checkout.</p>
+<ul>
+<li><strong>We don't collect your personal information.</strong> There is no account, no bank login, no analytics, and no tracking.</li>
+<li><strong>Your wallet never leaves your device.</strong> It holds only the card <em>product names</em> you pick (for example, "Amex Gold"). No card numbers, no bank credentials.</li>
+<li><strong>Picks are worked out on your device.</strong> The page you're shopping on, the store you're on, your order, and your wallet are never sent to us or anyone else.</li>
+<li><strong>We don't sell or share your data.</strong> We have none of it to sell or share.</li>
+<li><strong>One network request:</strong> once a day the extension downloads a public, digitally signed list of card reward rates. That request carries nothing about you.</li>
+</ul>
+<h2>1. What this policy covers</h2>
+<p>This policy covers the RayTech Card Picker Chrome extension ("the extension"). It is available only for Google Chrome at launch.</p>
+<h2>2. Information we collect</h2>
+<p><strong>We collect no personal information through the extension.</strong> The extension has no account system, no sign-in, no analytics, no advertising, and no tracking. We do not receive your wallet, your settings, the websites you visit, or what you buy.</p>
+<p>Two small exceptions, described honestly:</p>
+<ul>
+<li><strong>The catalog download.</strong> When the extension downloads the card-rates catalog (see Section 4), the server that hosts it sees the standard technical details that accompany any web request, such as your IP address and browser type. The request itself contains no information about you, your wallet, or your browsing.</li>
+<li><strong>If you contact us.</strong> If you email raghav.apoorv2@gmail.com, we will receive your email address and whatever you write. We use it only to reply and to improve the extension.</li>
+</ul>
+<p>Google, which runs the Chrome Web Store, gives developers aggregate numbers such as installs and ratings. That is how Google reports on the store, not something the extension sends us.</p>
+<h2>3. What the extension handles on your device</h2>
+<p>The extension works with the following information. <strong>All of it stays on your device</strong>, in Chrome's extension storage (<code>chrome.storage.local</code>). It is not sent to us or to anyone else.</p>
+<table>
+<thead>
+<tr>
+<th>What</th>
+<th>Why</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Your wallet:</strong> the product names of the cards you choose (for example, "Amex Gold" or "Sapphire Preferred"). No card numbers, account numbers, or bank credentials.</td>
+<td>To work out which of your cards earns the most.</td>
+</tr>
+<tr>
+<td><strong>Your settings:</strong> your point valuation, your Bank of America choice category, your answers about Flex activation, and yes/no answers for Prime, Lyft, and Robinhood Gold.</td>
+<td>To make the picks match your situation.</td>
+</tr>
+<tr>
+<td><strong>Checkout page details (read, not stored by us):</strong> on checkout pages of sites you have turned the extension on for, the extension reads <strong>only the order total and the merchant name</strong>. It does <strong>not</strong> read form fields, input fields, or payment fields.</td>
+<td>To compare your cards for that purchase.</td>
+</tr>
+</tbody>
+</table>
+<p>How this information is used:</p>
+<ul>
+<li>Picks are computed on your device, using your wallet, your settings, and the catalog.</li>
+<li>Nothing from this list is transmitted off your device.</li>
+<li>Chrome's <code>chrome.storage.local</code> is not synced to other devices by Chrome.</li>
+</ul>
+<h2>4. The card-rates catalog (the only network request)</h2>
+<p>To keep reward rates current, the extension downloads a public catalog of card reward rates and benefits from <code>https://max-rewards-catalog.pages.dev/</code>. This happens about once a day.</p>
+<ul>
+<li>The catalog is the same public file for everyone. It contains information about cards, not about you.</li>
+<li>The catalog is <strong>digitally signed (Ed25519)</strong>, and the extension verifies the signature before using it.</li>
+<li>The catalog is <strong>data only</strong>. It is not code, and the extension does not run anything it downloads.</li>
+<li>The request contains <strong>nothing about you</strong>: no wallet, no settings, no page, no merchant, no order.</li>
+</ul>
+<p><strong>What the host can see.</strong> The catalog is hosted on Cloudflare Pages. Like any website, the host receives standard request details such as your IP address and your browser's user-agent, and processes them to deliver the file. Cloudflare's own privacy policy explains how it handles that kind of data: <a href="https://www.cloudflare.com/privacypolicy/">https://www.cloudflare.com/privacypolicy/</a>. We do not add anything to the request that identifies you, and we do not use this data to identify you or to build a profile of you. No analytics (such as Cloudflare Web Analytics) are enabled on the catalog host, and we do not keep or look at request logs.</p>
+<h2>5. Permissions the extension asks for, and why</h2>
+<table>
+<thead>
+<tr>
+<th>Permission</th>
+<th>What it's used for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>storage</code></td>
+<td>Keeping your wallet and settings on your device.</td>
+</tr>
+<tr>
+<td><code>activeTab</code></td>
+<td>Letting the extension work on the tab you are looking at when you use it, without a standing permission.</td>
+</tr>
+<tr>
+<td><code>scripting</code></td>
+<td>Running the extension's checkout reader and its on-page pick only on sites you have allowed.</td>
+</tr>
+<tr>
+<td>Optional site access (<code>https://*/*</code>)</td>
+<td><strong>Asked for only when you turn the extension on for a specific site</strong> from the popup, and only for that exact site. Chrome requires the extension to declare a broad pattern in order to ask for any site you choose, but the extension requests one site at a time, and never at install.</td>
+</tr>
+</tbody>
+</table>
+<p><strong>You stay in control of site access:</strong></p>
+<ul>
+<li>The extension's content script runs <strong>only on sites you have turned on</strong>.</li>
+<li>On those sites it stays idle except on checkout pages.</li>
+<li>You can take access away at any time in the popup under <strong>Site options &gt; Remove access</strong>. You can also review or remove site access from Chrome's extension details page (<code>chrome://extensions</code>).</li>
+</ul>
+<h2>6. Deleting your information</h2>
+<p>Because we hold none of your information, there is nothing to delete on our side. You can remove everything the extension keeps on your device:</p>
+<ul>
+<li><strong>Remove a site:</strong> open the popup, then <strong>Site options &gt; Remove access</strong>. The extension can no longer run on that site.</li>
+<li><strong>Delete wallet and settings:</strong> open the popup, then go to <strong>Wallet &gt; Manage wallet &gt; Delete on this device</strong>. This resets your saved cards, nicknames, settings, paused sites, and saved site categories on this device. (To also remove granted site permissions and the cached catalog, uninstall the extension.)</li>
+<li><strong>Uninstall:</strong> go to <code>chrome://extensions</code> and remove the extension. Chrome deletes the extension's stored data (your wallet and settings) when you uninstall.</li>
+</ul>
+<h2>7. Sale and sharing</h2>
+<p>We do <strong>not</strong> sell, rent, or trade your information. We do <strong>not</strong> share it with advertisers, data brokers, or other third parties. We do not use it for advertising, and we do not use it to decide credit-worthiness or for lending. The only third party in the picture is the host of the public catalog (Section 4), which is not sent any information about you beyond what any web request carries.</p>
+<h2>8. Chrome Web Store User Data Policy and Limited Use</h2>
+<p>RayTech Card Picker's use of information received through Chrome extension APIs will adhere to the <a href="https://developer.chrome.com/docs/webstore/program-policies/user-data-faq">Chrome Web Store User Data Policy</a>, <strong>including the Limited Use requirements</strong>. In particular:</p>
+<ul>
+<li>We use the data the extension handles only to provide its single purpose: telling you which of your cards earns the most at checkout.</li>
+<li>We do not transfer or sell that data to third parties, except as the policy allows (for example, to comply with the law).</li>
+<li>We do not use or transfer that data for personalized advertising, or to determine credit-worthiness or for lending.</li>
+<li>We do not allow humans to read that data. It never reaches us, and we have no access to it.</li>
+</ul>
+<h2>9. Security</h2>
+<p>The wallet and settings stay on your device. The catalog is downloaded over HTTPS and its signature is verified before use. We never ask for, and the extension has no way to collect, card numbers or bank logins.</p>
+<h2>10. Children</h2>
+<p>RayTech Card Picker is not directed to children under 13, and we do not knowingly collect personal information from anyone, including children. Credit cards are for adults, and the extension is intended for people 18 or older.</p>
+<h2>11. Your rights</h2>
+<p>Depending on where you live (for example, the EU/UK or California), you may have rights to access, correct, or delete personal information a company holds about you. Since we do not collect personal information through the extension, there is nothing for us to access, correct, or delete. If you have emailed us and want that correspondence deleted, write to raghav.apoorv2@gmail.com.</p>
+<h2>12. Future features and changes to this policy</h2>
+<p>An <strong>optional RayTech account</strong> and <strong>storing payment information for direct pay</strong> are ideas for the future. <strong>They are not part of this version.</strong> Before any feature like that ships, or before the extension's data practices change in any other way, <strong>we will update this policy first</strong>, and the extension will tell you about the change inside the extension and ask for your agreement where required.</p>
+<p>We may also update this policy for other reasons. When we do, we will change the effective date at the top. The current version is always at https://roalts.com/card-picker/privacy.</p>
+<h2>13. Contact</h2>
+<p>Questions or concerns: <strong>raghav.apoorv2@gmail.com</strong>
+Operator: RayTech</p>
+</body>
+</html>
